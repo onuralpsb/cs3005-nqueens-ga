@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "nqueens: run N=8",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/nqueens",
+            "args": [
+                "run",
+                "--n",
+                "8",
+                "--seed",
+                "1"
+            ],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "make: derle",
+            "terminal": "integrated"
+        },
+        {
+            "name": "nqueens: menü",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/nqueens",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "terminal": "integrated",
+            "preLaunchTask": "make: derle"
+        }
+    ]
+}
