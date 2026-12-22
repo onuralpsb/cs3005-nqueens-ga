@@ -22,7 +22,7 @@
 | Console UI / command line | Both | Both | `src/ui.c`, `src/main.c`, `README.md` |
 | Test suite and test document | Both | Both | `tests/test_main.c`, `docs/test_results.md` |
 | Experimental evaluation (plan, runs, analysis) | Both | Both | `docs/experiment_plan.md`, `experiments/`, `results/`, `docs/report.md` |
-| Report and demonstration video | Both | Both | `docs/report.md`, `docs/demo_script.md`, recorded video |
+| Report and demonstration video | Both | Both | `docs/report.md`, recorded video |
 
 Version control: a `git` repository exists in the project folder. Commit history should show both students' work; no commits have been made yet.
 
@@ -42,6 +42,9 @@ unit tests, experiment configurations, plotting/verification scripts, and the fi
 5. A pilot experiment exposed a design flaw (random baseline and GA used the same random numbers for the first 100 chromosomes); it was corrected and
    the pilot output kept. The result tables in the report are copied from `results/main_raw_summary.csv`, which was produced by the program.
 6. Hypotheses were written down before the main run (`docs/experiment_plan.md`); the report states where the data did not support them.
+
+7. An extra experiment comparing swap and inversion mutation (`experiments/inversion_compare.cfg`, results in `results/inversion_compare*.csv`) was configured and run by Claude in a separate session; its configuration A reproduced configuration A of the main run exactly. The students must re-run it themselves before citing it.
+8. A second, shorter technical report (`docs/NQueens_Technical_Report.pdf`) was laid out by Claude in a separate session from the existing report, results and test files.
 
 **What the students must still do:** read and understand every module (see `docs/03_calisma_rehberi_TR.md`), re-run the commands in the README,
 correct this statement and the contribution table to describe their own actual work, and record the demonstration. No references/citations were included in the report, so none had to be verified.
