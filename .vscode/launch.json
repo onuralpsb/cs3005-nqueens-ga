@@ -14,18 +14,18 @@
                 "1"
             ],
             "cwd": "${workspaceFolder}",
-            "preLaunchTask": "make: derle",
+            "preLaunchTask": "make: build",
             "terminal": "integrated"
         },
         {
-            "name": "nqueens: menü",
+            "name": "nqueens: menu",
             "type": "lldb",
             "request": "launch",
             "program": "${workspaceFolder}/build/nqueens",
             "args": [],
             "cwd": "${workspaceFolder}",
             "terminal": "integrated",
-            "preLaunchTask": "make: derle"
+            "preLaunchTask": "make: build"
         }
     ]
 }

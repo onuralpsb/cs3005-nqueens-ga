@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "make: derle",
+            "label": "make: build",
             "type": "shell",
             "command": "make",
             "options": {
@@ -28,7 +28,7 @@
             ]
         },
         {
-            "label": "C/C++: clang etkin dosyayı derle",
+            "label": "C/C++: clang build active file",
             "type": "shell",
             "command": "make",
             "options": {
@@ -37,10 +37,10 @@
             "problemMatcher": [
                 "$gcc"
             ],
-            "detail": "VS Code'un otomatik görevi yerine projeyi make ile derler."
+            "detail": "Builds the project with make instead of the default VS Code task."
         },
         {
-            "label": "nqueens: derle ve çalıştır (N=8)",
+            "label": "nqueens: build and run (N=8)",
             "type": "shell",
             "command": "make && ./build/nqueens run --n 8 --seed 1",
             "options": {
@@ -55,7 +55,7 @@
             }
         },
         {
-            "label": "nqueens: menü",
+            "label": "nqueens: menu",
             "type": "shell",
             "command": "make && ./build/nqueens",
             "options": {

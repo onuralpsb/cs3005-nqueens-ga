@@ -46,5 +46,5 @@ unit tests, experiment configurations, plotting/verification scripts, and the fi
 7. An extra experiment comparing swap and inversion mutation (`experiments/inversion_compare.cfg`, results in `results/inversion_compare*.csv`) was configured and run by Claude in a separate session; its configuration A reproduced configuration A of the main run exactly. The students must re-run it themselves before citing it.
 8. A second, shorter technical report (`docs/NQueens_Technical_Report.pdf`) was laid out by Claude in a separate session from the existing report, results and test files.
 
-**What the students must still do:** read and understand every module (see `docs/03_calisma_rehberi_TR.md`), re-run the commands in the README,
+**What the students must still do:** read and understand every module (see `docs/03_study_guide.md`), re-run the commands in the README,
 correct this statement and the contribution table to describe their own actual work, and record the demonstration. No references/citations were included in the report, so none had to be verified.
