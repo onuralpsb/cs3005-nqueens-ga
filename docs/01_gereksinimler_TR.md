@@ -35,7 +35,7 @@ Proje 2 (öğrenci kayıt sistemi) çok sayıda iş kuralı, kalıcılık ve ver
 5. Deney yapılandırmaları + ham sonuçlar → `experiments/`, `results/`
 6. Teknik rapor **≈10–15 sayfa** (ek ve kaynak kod hariç) → `docs/report.md` (+ `report.html`)
 7. Katkı tablosu + AI-kullanım beyanı → `docs/contributions_and_ai_statement.md`
-8. **15–20 dakikalık demo videosu** → *kayıt sizin yapmanız gereken tek parça*; senaryo: `docs/demo_script.md`
+8. **15–20 dakikalık demo videosu** → *kayıt sizin yapmanız gereken tek parça*; komutlar: README'deki örnek komutlar
 
 ## 3. Proje 3’e özgü gereksinimler (PDF sayfa 12–16)
 

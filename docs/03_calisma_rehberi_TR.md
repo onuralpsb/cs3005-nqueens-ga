@@ -26,4 +26,4 @@ Demoda “şu fonksiyonu açıkla”, “şu yürütmeyi izle”, “şu hatayı
 1. Kodu okuyun, `make test` ve `./build/nqueens batch experiments/quick_demo.cfg` çalıştırın.
 2. `docs/contributions_and_ai_statement.md` içindeki katkı tablosunu **gerçek işbölümünüze** göre düzeltin; git commit’lerini bölümlere göre yapın (her biri kendi adıyla).
 3. `docs/report.md` → `docs/report.html` (bkz. `scripts/build_report_html.py`) → tarayıcıdan PDF olarak yazdırın; sayfa sayısını kontrol edin (hedef 10–15).
-4. 15–20 dakikalık videoyu `docs/demo_script.md` ile kaydedin.
+4. 15–20 dakikalık videoyu kaydedin (komutlar için README'deki örnek komutlara bakın).

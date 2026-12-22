@@ -93,7 +93,7 @@ Re-running with the same file reproduces every column except `time_sec`.
 | `experiments/` | `main.cfg`, `pilot.cfg`, `quick_demo.cfg` |
 | `results/` | raw results, summaries, convergence logs (kept unmodified) |
 | `scripts/` | `verify_results.py` (independent re-validation), `plot_results.py`, `make_convergence_logs.sh` |
-| `docs/` | report, plan, test results, contribution table + AI statement, demo script, Turkish requirement/plan notes |
+| `docs/` | report, plan, test results, contribution table + AI statement, extra technical report PDF, Turkish requirement/plan notes |
 
 ## Reproducing the report
 ```bash
